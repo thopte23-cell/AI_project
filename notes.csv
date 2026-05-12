@@ -1,0 +1,261 @@
+student_id,subject,notes
+1,Geography,Climate notes
+2,Computer,HTML introduction
+3,Geography,Natural disasters
+4,Social Studies,Map practice
+5,Social Studies,Civics questions
+6,Hindi,कहानी लेखन
+7,Geography,Water resources
+8,English,Poetry analysis
+9,Computer,Networking concepts
+10,Math,Geometry theorems
+11,English,Reading comprehension
+12,Geography,Water resources
+13,Computer,Networking concepts
+14,Chemistry,Periodic table notes
+15,Biology,Genetics basics
+16,Science,Energy sources notes
+17,Math,Geometry theorems
+18,Biology,Cell structure notes
+19,Physics,Magnetism basics
+20,English,Poetry analysis
+21,Computer,Database notes
+22,English,Essay writing notes
+23,Math,Fractions practice
+24,Social Studies,Civics questions
+25,Math,Algebra formulas
+26,Biology,Photosynthesis notes
+27,Chemistry,Periodic table notes
+28,Geography,Climate notes
+29,Social Studies,Map practice
+30,Social Studies,Civics questions
+31,Hindi,मुहावरे और लोकोक्तियाँ
+32,Science,Energy sources notes
+33,Hindi,पाठ सारांश
+34,Biology,Respiration process
+35,Geography,Natural disasters
+36,English,Grammar exercises
+37,Science,Force and motion notes
+38,Science,Energy sources notes
+39,English,Poetry analysis
+40,Hindi,मुहावरे और लोकोक्तियाँ
+41,Science,Human body notes
+42,Computer,Python basics
+43,Geography,Soil types
+44,Hindi,कहानी लेखन
+45,English,Essay writing notes
+46,Computer,Networking concepts
+47,Hindi,मुहावरे और लोकोक्तियाँ
+48,Social Studies,Economics summary
+49,Hindi,पाठ सारांश
+50,Physics,Magnetism basics
+51,Science,Human body notes
+52,Math,Trigonometry notes
+53,Math,Algebra formulas
+54,Social Studies,History chapter notes
+55,Chemistry,Organic chemistry
+56,Science,Plant kingdom notes
+57,Social Studies,Map practice
+58,Math,Algebra formulas
+59,Science,Human body notes
+60,Biology,Photosynthesis notes
+61,Social Studies,Economics summary
+62,Social Studies,Map practice
+63,Hindi,मुहावरे और लोकोक्तियाँ
+64,Computer,HTML introduction
+65,Geography,Water resources
+66,Geography,Soil types
+67,Chemistry,Periodic table notes
+68,Science,Human body notes
+69,Geography,Water resources
+70,Computer,Database notes
+71,Social Studies,Civics questions
+72,Social Studies,Civics questions
+73,Math,Fractions practice
+74,Biology,Cell structure notes
+75,Hindi,मुहावरे और लोकोक्तियाँ
+76,Science,Energy sources notes
+77,English,Grammar exercises
+78,Physics,Electricity notes
+79,Physics,Light reflection
+80,English,Poetry analysis
+81,Physics,Magnetism basics
+82,Science,Energy sources notes
+83,Biology,Genetics basics
+84,Chemistry,Chemical reactions
+85,Social Studies,Civics questions
+86,Social Studies,Map practice
+87,Geography,Soil types
+88,Biology,Respiration process
+89,Biology,Photosynthesis notes
+90,Science,Energy sources notes
+91,Geography,Climate notes
+92,English,Poetry analysis
+93,Chemistry,Periodic table notes
+94,Hindi,पाठ सारांश
+95,Social Studies,Civics questions
+96,Science,Force and motion notes
+97,Biology,Respiration process
+98,Science,Human body notes
+99,Physics,Magnetism basics
+100,Physics,Laws of motion
+101,Computer,Networking concepts
+102,Hindi,मुहावरे और लोकोक्तियाँ
+103,Geography,Climate notes
+104,Science,Human body notes
+105,Math,Geometry theorems
+106,Geography,Natural disasters
+107,English,Reading comprehension
+108,Physics,Laws of motion
+109,Chemistry,Organic chemistry
+110,Hindi,व्याकरण नोट्स
+111,Biology,Genetics basics
+112,Science,Energy sources notes
+113,Chemistry,Acids and bases
+114,Chemistry,Organic chemistry
+115,Chemistry,Chemical reactions
+116,English,Reading comprehension
+117,Geography,Soil types
+118,Biology,Photosynthesis notes
+119,Math,Fractions practice
+120,Hindi,कहानी लेखन
+121,Physics,Magnetism basics
+122,Biology,Photosynthesis notes
+123,Geography,Soil types
+124,Hindi,पाठ सारांश
+125,Computer,HTML introduction
+126,Science,Force and motion notes
+127,Math,Trigonometry notes
+128,Physics,Light reflection
+129,Hindi,मुहावरे और लोकोक्तियाँ
+130,Computer,Database notes
+131,Social Studies,Map practice
+132,Social Studies,Map practice
+133,Chemistry,Acids and bases
+134,Hindi,पाठ सारांश
+135,Chemistry,Chemical reactions
+136,Math,Algebra formulas
+137,Hindi,कहानी लेखन
+138,Chemistry,Organic chemistry
+139,Hindi,मुहावरे और लोकोक्तियाँ
+140,Math,Algebra formulas
+141,Biology,Respiration process
+142,Science,Human body notes
+143,Geography,Natural disasters
+144,Social Studies,Map practice
+145,Social Studies,Economics summary
+146,Math,Fractions practice
+147,Hindi,पाठ सारांश
+148,Social Studies,Map practice
+149,Math,Geometry theorems
+150,Chemistry,Chemical reactions
+151,Science,Plant kingdom notes
+152,Chemistry,Acids and bases
+153,Social Studies,Map practice
+154,Hindi,मुहावरे और लोकोक्तियाँ
+155,Biology,Genetics basics
+156,Math,Fractions practice
+157,Math,Fractions practice
+158,English,Poetry analysis
+159,Hindi,कहानी लेखन
+160,Hindi,मुहावरे और लोकोक्तियाँ
+161,Chemistry,Chemical reactions
+162,Social Studies,Map practice
+163,English,Poetry analysis
+164,English,Grammar exercises
+165,Physics,Electricity notes
+166,Geography,Water resources
+167,Chemistry,Chemical reactions
+168,Chemistry,Acids and bases
+169,Social Studies,Economics summary
+170,Science,Energy sources notes
+171,Biology,Genetics basics
+172,Physics,Light reflection
+173,Physics,Magnetism basics
+174,Science,Force and motion notes
+175,Biology,Respiration process
+176,Social Studies,History chapter notes
+177,Social Studies,Economics summary
+178,Science,Human body notes
+179,English,Essay writing notes
+180,Computer,Python basics
+181,Geography,Natural disasters
+182,Social Studies,Civics questions
+183,Social Studies,Map practice
+184,Social Studies,Map practice
+185,Math,Trigonometry notes
+186,Chemistry,Periodic table notes
+187,Science,Energy sources notes
+188,English,Grammar exercises
+189,Hindi,मुहावरे और लोकोक्तियाँ
+190,Geography,Climate notes
+191,Hindi,मुहावरे और लोकोक्तियाँ
+192,Chemistry,Chemical reactions
+193,Social Studies,Civics questions
+194,Hindi,व्याकरण नोट्स
+195,English,Grammar exercises
+196,Hindi,व्याकरण नोट्स
+197,Computer,Networking concepts
+198,Chemistry,Periodic table notes
+199,Physics,Electricity notes
+200,Physics,Magnetism basics
+201,English,Grammar exercises
+202,Computer,HTML introduction
+203,Science,Energy sources notes
+204,Biology,Photosynthesis notes
+205,Computer,Database notes
+206,Hindi,मुहावरे और लोकोक्तियाँ
+207,Chemistry,Acids and bases
+208,Biology,Cell structure notes
+209,English,Poetry analysis
+210,Social Studies,Civics questions
+211,Physics,Light reflection
+212,Geography,Climate notes
+213,Math,Fractions practice
+214,Social Studies,History chapter notes
+215,Social Studies,History chapter notes
+216,Geography,Water resources
+217,Chemistry,Periodic table notes
+218,Chemistry,Chemical reactions
+219,English,Grammar exercises
+220,Biology,Cell structure notes
+221,Geography,Natural disasters
+222,English,Grammar exercises
+223,Chemistry,Periodic table notes
+224,Biology,Cell structure notes
+225,Biology,Genetics basics
+226,Geography,Natural disasters
+227,Geography,Water resources
+228,Geography,Climate notes
+229,Geography,Natural disasters
+230,Physics,Laws of motion
+231,Social Studies,Map practice
+232,Hindi,पाठ सारांश
+233,Hindi,व्याकरण नोट्स
+234,Hindi,कहानी लेखन
+235,Chemistry,Acids and bases
+236,Computer,Database notes
+237,Hindi,मुहावरे और लोकोक्तियाँ
+238,Computer,Networking concepts
+239,Hindi,पाठ सारांश
+240,English,Reading comprehension
+241,Geography,Natural disasters
+242,Chemistry,Periodic table notes
+243,Physics,Magnetism basics
+244,Physics,Light reflection
+245,English,Essay writing notes
+246,English,Grammar exercises
+247,Social Studies,Economics summary
+248,Hindi,कहानी लेखन
+249,Geography,Soil types
+250,Biology,Photosynthesis notes
+251,Computer,Database notes
+252,Social Studies,Map practice
+253,Geography,Climate notes
+254,Biology,Photosynthesis notes
+255,Geography,Soil types
+256,Chemistry,Organic chemistry
+257,English,Poetry analysis
+258,Math,Algebra formulas
+259,Geography,Water resources
+260,English,Grammar exercises

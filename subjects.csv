@@ -1,0 +1,261 @@
+student_id,subject,chapter,difficulty,weak
+1,Hindi,Gadya,Hard,Yes
+2,Hindi,Lekhan,Hard,No
+3,Science,Motion,Medium,Yes
+4,English,Poetry,Medium,Yes
+5,Hindi,Kavita,Easy,No
+6,Social,History,Medium,Yes
+7,Maths,Statistics,Hard,Yes
+8,English,Poetry,Hard,No
+9,Hindi,Kavita,Easy,No
+10,Science,Atoms,Easy,No
+11,English,Poetry,Medium,Yes
+12,Maths,Statistics,Medium,Yes
+13,English,Reading Comprehension,Easy,No
+14,Maths,Statistics,Medium,Yes
+15,Maths,Polynomials,Easy,No
+16,Hindi,Kavita,Easy,Yes
+17,Hindi,Lekhan,Hard,Yes
+18,Maths,Triangles,Medium,No
+19,Social,History,Hard,Yes
+20,English,Poetry,Medium,Yes
+21,English,Poetry,Medium,Yes
+22,Hindi,Vyakaran,Medium,No
+23,English,Reading Comprehension,Hard,Yes
+24,Social,Civics,Hard,No
+25,Maths,Coordinate Geometry,Easy,No
+26,Science,Light,Medium,Yes
+27,English,Reading Comprehension,Easy,Yes
+28,Hindi,Lekhan,Hard,Yes
+29,Maths,Statistics,Easy,Yes
+30,Science,Light,Medium,No
+31,English,Poetry,Easy,No
+32,Maths,Statistics,Easy,No
+33,Hindi,Vyakaran,Easy,No
+34,Social,Geography,Easy,No
+35,Maths,Triangles,Hard,No
+36,Social,Geography,Hard,No
+37,English,Reading Comprehension,Medium,No
+38,Hindi,Kavita,Medium,No
+39,Social,Civics,Medium,Yes
+40,Hindi,Gadya,Medium,No
+41,English,Writing Skills,Easy,Yes
+42,English,Writing Skills,Easy,Yes
+43,Hindi,Kavita,Easy,No
+44,English,Writing Skills,Hard,No
+45,Science,Light,Hard,Yes
+46,English,Grammar,Hard,Yes
+47,Social,Geography,Hard,Yes
+48,Hindi,Lekhan,Easy,No
+49,Science,Electricity,Medium,No
+50,Hindi,Kavita,Medium,Yes
+51,Science,Light,Medium,Yes
+52,English,Poetry,Hard,Yes
+53,English,Grammar,Easy,Yes
+54,Hindi,Lekhan,Medium,No
+55,Science,Atoms,Easy,Yes
+56,Hindi,Vyakaran,Medium,Yes
+57,Science,Light,Medium,No
+58,Social,History,Hard,No
+59,Social,Civics,Medium,No
+60,English,Writing Skills,Medium,Yes
+61,Maths,Polynomials,Medium,No
+62,Maths,Coordinate Geometry,Medium,Yes
+63,Maths,Polynomials,Easy,No
+64,Hindi,Kavita,Medium,Yes
+65,Hindi,Kavita,Medium,No
+66,Hindi,Lekhan,Medium,No
+67,Science,Motion,Hard,Yes
+68,Maths,Trigonometry,Medium,Yes
+69,Maths,Coordinate Geometry,Hard,No
+70,Hindi,Gadya,Hard,No
+71,Maths,Polynomials,Medium,Yes
+72,Science,Life Processes,Medium,Yes
+73,Maths,Trigonometry,Medium,Yes
+74,Social,Geography,Easy,Yes
+75,Hindi,Gadya,Hard,No
+76,Social,Geography,Medium,No
+77,Maths,Triangles,Hard,Yes
+78,Social,Economics,Easy,No
+79,English,Poetry,Hard,No
+80,English,Grammar,Medium,No
+81,Science,Atoms,Hard,No
+82,Maths,Trigonometry,Medium,No
+83,English,Poetry,Hard,Yes
+84,English,Poetry,Medium,No
+85,Social,Economics,Medium,No
+86,Hindi,Gadya,Easy,Yes
+87,Maths,Coordinate Geometry,Medium,No
+88,English,Reading Comprehension,Hard,Yes
+89,Hindi,Gadya,Medium,Yes
+90,Science,Life Processes,Medium,Yes
+91,Social,History,Medium,No
+92,Hindi,Kavita,Medium,Yes
+93,Hindi,Kavita,Hard,No
+94,English,Writing Skills,Medium,Yes
+95,Maths,Polynomials,Medium,Yes
+96,Hindi,Lekhan,Medium,Yes
+97,English,Reading Comprehension,Hard,No
+98,Social,Geography,Hard,No
+99,Hindi,Lekhan,Medium,Yes
+100,Science,Atoms,Easy,No
+101,Hindi,Gadya,Medium,No
+102,Science,Atoms,Medium,Yes
+103,English,Reading Comprehension,Hard,Yes
+104,English,Reading Comprehension,Easy,Yes
+105,Maths,Trigonometry,Hard,No
+106,Hindi,Lekhan,Easy,No
+107,Hindi,Lekhan,Hard,Yes
+108,Maths,Trigonometry,Easy,No
+109,Social,Geography,Medium,Yes
+110,Science,Electricity,Hard,No
+111,English,Grammar,Easy,No
+112,English,Poetry,Easy,No
+113,Hindi,Lekhan,Easy,No
+114,English,Reading Comprehension,Medium,Yes
+115,Maths,Coordinate Geometry,Hard,Yes
+116,Social,Geography,Easy,Yes
+117,Social,Civics,Medium,No
+118,Maths,Polynomials,Hard,Yes
+119,Science,Light,Hard,No
+120,Science,Life Processes,Hard,No
+121,Maths,Polynomials,Medium,No
+122,Hindi,Vyakaran,Easy,No
+123,English,Poetry,Hard,No
+124,Maths,Statistics,Easy,No
+125,Hindi,Kavita,Hard,No
+126,Social,History,Medium,Yes
+127,Hindi,Gadya,Easy,No
+128,Hindi,Kavita,Hard,No
+129,Maths,Triangles,Hard,Yes
+130,Hindi,Vyakaran,Hard,No
+131,English,Grammar,Medium,Yes
+132,Hindi,Gadya,Hard,Yes
+133,Maths,Polynomials,Easy,Yes
+134,Hindi,Vyakaran,Easy,No
+135,English,Reading Comprehension,Hard,No
+136,Maths,Triangles,Medium,Yes
+137,Maths,Trigonometry,Medium,Yes
+138,Maths,Polynomials,Medium,Yes
+139,Hindi,Gadya,Easy,Yes
+140,Science,Atoms,Medium,No
+141,Maths,Triangles,Hard,No
+142,Science,Atoms,Medium,Yes
+143,Hindi,Kavita,Medium,Yes
+144,Social,History,Medium,No
+145,Maths,Coordinate Geometry,Easy,Yes
+146,Maths,Polynomials,Medium,Yes
+147,Social,Civics,Hard,No
+148,Maths,Statistics,Easy,Yes
+149,Social,History,Medium,No
+150,English,Grammar,Easy,No
+151,Maths,Trigonometry,Medium,Yes
+152,Science,Light,Hard,Yes
+153,English,Writing Skills,Medium,Yes
+154,Maths,Polynomials,Medium,Yes
+155,English,Writing Skills,Easy,No
+156,Social,Economics,Hard,Yes
+157,English,Poetry,Hard,Yes
+158,Social,Geography,Easy,No
+159,Science,Light,Hard,Yes
+160,English,Reading Comprehension,Medium,No
+161,Hindi,Kavita,Easy,No
+162,English,Reading Comprehension,Easy,No
+163,Hindi,Lekhan,Medium,No
+164,Hindi,Vyakaran,Medium,Yes
+165,Hindi,Vyakaran,Medium,Yes
+166,Hindi,Lekhan,Hard,Yes
+167,English,Writing Skills,Easy,Yes
+168,English,Writing Skills,Medium,No
+169,Hindi,Lekhan,Medium,Yes
+170,Science,Electricity,Hard,No
+171,Social,Civics,Easy,Yes
+172,Maths,Trigonometry,Easy,Yes
+173,Science,Atoms,Easy,No
+174,Maths,Coordinate Geometry,Medium,Yes
+175,Social,Civics,Medium,Yes
+176,Science,Light,Hard,Yes
+177,English,Grammar,Easy,Yes
+178,Maths,Triangles,Medium,No
+179,Social,Geography,Easy,Yes
+180,Social,Economics,Easy,Yes
+181,Science,Life Processes,Hard,No
+182,Maths,Coordinate Geometry,Easy,Yes
+183,Maths,Coordinate Geometry,Medium,No
+184,Social,Civics,Easy,No
+185,Science,Motion,Easy,No
+186,Science,Atoms,Medium,Yes
+187,Hindi,Kavita,Hard,No
+188,Maths,Polynomials,Hard,No
+189,Social,Geography,Easy,No
+190,Hindi,Vyakaran,Medium,Yes
+191,Science,Life Processes,Medium,No
+192,English,Writing Skills,Medium,No
+193,Maths,Statistics,Easy,No
+194,Science,Life Processes,Hard,Yes
+195,English,Grammar,Medium,No
+196,Hindi,Gadya,Medium,Yes
+197,Maths,Coordinate Geometry,Medium,Yes
+198,Science,Motion,Easy,No
+199,Social,History,Easy,No
+200,Maths,Statistics,Hard,No
+201,Science,Electricity,Hard,No
+202,Social,History,Medium,No
+203,English,Poetry,Hard,No
+204,Hindi,Kavita,Hard,Yes
+205,Hindi,Lekhan,Medium,No
+206,Science,Motion,Hard,Yes
+207,Maths,Coordinate Geometry,Hard,Yes
+208,Science,Electricity,Easy,No
+209,Science,Electricity,Medium,Yes
+210,Social,Economics,Hard,Yes
+211,Science,Motion,Medium,Yes
+212,Hindi,Lekhan,Hard,No
+213,Hindi,Gadya,Hard,Yes
+214,English,Writing Skills,Easy,Yes
+215,Science,Electricity,Hard,Yes
+216,Social,Civics,Hard,No
+217,Social,Civics,Medium,Yes
+218,English,Poetry,Hard,Yes
+219,Science,Atoms,Easy,No
+220,English,Writing Skills,Hard,No
+221,Social,Geography,Easy,No
+222,Maths,Triangles,Easy,Yes
+223,Maths,Coordinate Geometry,Medium,Yes
+224,Maths,Triangles,Medium,No
+225,Hindi,Gadya,Medium,No
+226,Hindi,Gadya,Medium,Yes
+227,Maths,Trigonometry,Easy,No
+228,Hindi,Kavita,Easy,No
+229,Social,Geography,Medium,No
+230,Maths,Coordinate Geometry,Medium,Yes
+231,Hindi,Kavita,Medium,No
+232,Science,Light,Easy,No
+233,Maths,Statistics,Easy,No
+234,Hindi,Gadya,Easy,Yes
+235,Social,Civics,Medium,Yes
+236,Science,Motion,Medium,Yes
+237,Science,Motion,Hard,Yes
+238,Social,History,Medium,No
+239,Social,History,Easy,No
+240,Social,Civics,Hard,No
+241,Social,History,Easy,Yes
+242,Social,Civics,Medium,No
+243,English,Writing Skills,Medium,No
+244,Science,Atoms,Easy,Yes
+245,Science,Atoms,Medium,No
+246,English,Reading Comprehension,Medium,No
+247,Maths,Trigonometry,Medium,Yes
+248,Science,Atoms,Hard,No
+249,Social,Economics,Medium,Yes
+250,English,Grammar,Easy,No
+251,Social,Economics,Easy,Yes
+252,Science,Electricity,Hard,Yes
+253,Science,Electricity,Hard,No
+254,Science,Atoms,Easy,No
+255,English,Writing Skills,Hard,No
+256,Science,Atoms,Easy,Yes
+257,Hindi,Vyakaran,Medium,No
+258,Social,Civics,Easy,No
+259,Social,Civics,Medium,No
+260,Maths,Coordinate Geometry,Medium,No

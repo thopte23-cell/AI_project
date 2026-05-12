@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Planner</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #090b10;
+            --surface: rgba(15, 23, 42, 0.95);
+            --surface-strong: #111827;
+            --border: rgba(255, 255, 255, 0.08);
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+            --accent: #7c3aed;
+            --accent-soft: rgba(124, 58, 237, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background: radial-gradient(circle at top, rgba(124, 58, 237, 0.18), transparent 40%),
+                radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.15), transparent 35%),
+                linear-gradient(180deg, #070a12, #090b10 60%, #101827);
+            color: var(--text);
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 24px 0 16px;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(2.2rem, 3vw, 3.4rem);
+            letter-spacing: -0.04em;
+        }
+
+        .hero p {
+            margin: 12px auto 0;
+            max-width: 640px;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        .grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            box-shadow: 0 22px 80px rgba(0, 0, 0, 0.24);
+            padding: 24px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        .section-header h2 {
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .controls {
+            display: grid;
+            gap: 16px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            color: var(--muted);
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            min-height: 46px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.9);
+            color: var(--text);
+            font-size: 0.98rem;
+            outline: none;
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        button {
+            border: none;
+            border-radius: 14px;
+            padding: 14px 22px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 18px 35px rgba(124, 58, 237, 0.18);
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #7c3aed, #38bdf8);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .metric {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(15, 23, 42, 0.95));
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+        }
+
+        .metric h3 {
+            margin: 0 0 8px;
+            color: #fff;
+            font-size: 2rem;
+        }
+
+        .metric p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .notification {
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 16px;
+            background: rgba(29, 78, 216, 0.08);
+            border: 1px solid rgba(59, 130, 246, 0.22);
+            color: #dbeafe;
+        }
+
+        .output-box {
+            white-space: pre-wrap;
+            margin-top: 14px;
+            padding: 16px;
+            border-radius: 16px;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #d1d5db;
+            min-height: 100px;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(34, 197, 94, 0.12);
+            color: #d1fae5;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 860px) {
+            .row,
+            .metric-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="hero">
+            <p class="status-pill">Live Web Frontend</p>
+            <h1>📚 AI Powered Study Planner</h1>
+            <p>Convert your study details into a responsive planner with AI support, smart material generation, and a Pomodoro timer.</p>
+        </div>
+
+        <div class="grid">
+            <section class="card">
+                <div class="section-header">
+                    <div>
+                        <h2>📝 Student Information</h2>
+                        <p class="notification" id="saveNotification">Enter your details and save them to the backend.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div>
+                        <label for="studentName">Student Name</label>
+                        <input id="studentName" type="text" placeholder="Your name" autocomplete="name">
+                    </div>
+                    <div>
+                        <label for="studentClass">Class</label>
+                        <input id="studentClass" type="text" value="9" placeholder="Class">
+                    </div>
+                    <div>
+                        <label for="dailyHours">Daily Study Hours</label>
+                        <input id="dailyHours" type="number" min="1" placeholder="3">
+                    </div>
+                    <div>
+                        <label for="subjects">Subjects</label>
+                        <input id="subjects" type="text" placeholder="Maths, Science, English">
+                    </div>
+                    <div style="grid-column: 1 / -1;">
+                        <label for="weakSubjects">Weak Subjects</label>
+                        <input id="weakSubjects" type="text" placeholder="Maths">
+                    </div>
+                </div>
+                <div style="margin-top: 20px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center;">
+                    <button id="saveInfoBtn" class="btn btn-primary">Save Information</button>
+                    <span id="saveResult" class="notification" style="display:none"></span>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="section-header">
+                    <h2>📅 Smart Study Planner</h2>
+                </div>
+                <div class="metric-grid">
+                    <div class="metric">
+                        <h3 id="metricHours">15</h3>
+                        <p>Total Study Hours</p>
+                    </div>
+                    <div class="metric">
+                        <h3 id="metricStreak">5</h3>
+                        <p>Study Streak</p>
+                    </div>
+                    <div class="metric">
+                        <h3 id="metricSubjects">3</h3>
+                        <p>Subjects Tracked</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="section-header">
+                    <h2>🤖 AI Study Chatbot</h2>
+                </div>
+                <div class="controls">
+                    <label for="aiQuestion">Ask anything about your study plan</label>
+                    <textarea id="aiQuestion" placeholder="Ask: What should I study today?"></textarea>
+                    <button id="askAiBtn" class="btn btn-primary">Ask AI</button>
+                    <div id="aiAnswer" class="output-box">AI answer appears here.</div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="section-header">
+                    <h2>📖 AI Study Material Generator</h2>
+                </div>
+                <div class="controls">
+                    <label for="materialTopic">Material Topic</label>
+                    <input id="materialTopic" type="text" placeholder="E.g. Newton's laws">
+                    <label for="materialType">Material Type</label>
+                    <select id="materialType">
+                        <option value="MCQs">MCQs</option>
+                        <option value="Flashcards">Flashcards</option>
+                        <option value="Revision Notes">Revision Notes</option>
+                    </select>
+                    <button id="generateMaterialBtn" class="btn btn-primary">Generate Material</button>
+                    <div id="materialOutput" class="output-box">Generated material will show here.</div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="section-header">
+                    <h2>⏰ Pomodoro Timer</h2>
+                </div>
+                <div style="display: grid; gap: 18px; align-items: center;">
+                    <div style="font-size: clamp(2rem, 4vw, 4rem); font-weight: 700; text-align: center;"> <span id="pomodoroTimer">25:00</span></div>
+                    <p style="text-align: center; color: var(--muted);">Focus for 25 minutes, then take a 5-minute break.</p>
+                    <div style="display:flex;justify-content:center; gap:14px; flex-wrap:wrap;">
+                        <button id="startTimerBtn" class="btn btn-primary">Start Timer</button>
+                        <button id="resetTimerBtn" class="btn btn-secondary">Reset</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer style="text-align:center; margin-top:32px; color: var(--muted);">
+            AI Study Planner Project | Class 9
+        </footer>
+    </div>
+
+    <script>
+        const saveInfoBtn = document.getElementById('saveInfoBtn');
+        const askAiBtn = document.getElementById('askAiBtn');
+        const generateMaterialBtn = document.getElementById('generateMaterialBtn');
+        const startTimerBtn = document.getElementById('startTimerBtn');
+        const resetTimerBtn = document.getElementById('resetTimerBtn');
+        const aiAnswer = document.getElementById('aiAnswer');
+        const materialOutput = document.getElementById('materialOutput');
+        const pomodoroTimer = document.getElementById('pomodoroTimer');
+        const saveResult = document.getElementById('saveResult');
+        const metricHours = document.getElementById('metricHours');
+        const metricStreak = document.getElementById('metricStreak');
+        const metricSubjects = document.getElementById('metricSubjects');
+
+        let timerId = null;
+        let remainingSeconds = 1500;
+
+        function formatTime(seconds) {
+            const mins = String(Math.floor(seconds / 60)).padStart(2, '0');
+            const secs = String(seconds % 60).padStart(2, '0');
+            return `${mins}:${secs}`;
+        }
+
+        function setStatus(element, message, success = true) {
+            element.style.display = 'block';
+            element.textContent = message;
+            element.style.background = success ? 'rgba(34, 197, 94, 0.12)' : 'rgba(220, 38, 38, 0.14)';
+            element.style.borderColor = success ? 'rgba(34, 197, 94, 0.25)' : 'rgba(220, 38, 38, 0.24)';
+        }
+
+        async function postJson(url, data) {
+            const response = await fetch(url, {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+            return response.json();
+        }
+
+        saveInfoBtn.addEventListener('click', async () => {
+            const payload = {
+                name: document.getElementById('studentName').value.trim(),
+                student_class: document.getElementById('studentClass').value.trim(),
+                daily_hours: Number(document.getElementById('dailyHours').value),
+                subjects: document.getElementById('subjects').value.trim(),
+                weak_subjects: document.getElementById('weakSubjects').value.trim()
+            };
+
+            if (!payload.name) {
+                setStatus(saveResult, 'Student name is required.', false);
+                return;
+            }
+
+            const result = await postJson('/save-info', payload);
+            if (result.message) {
+                setStatus(saveResult, result.message, true);
+                await refreshSummary();
+            } else {
+                setStatus(saveResult, result.error || 'Unable to save information.', false);
+            }
+        });
+
+        askAiBtn.addEventListener('click', async () => {
+            const question = document.getElementById('aiQuestion').value.trim();
+            if (!question) {
+                aiAnswer.textContent = 'Please type a question first.';
+                return;
+            }
+            aiAnswer.textContent = 'Loading answer…';
+            const result = await postJson('/ask-ai', {question});
+            aiAnswer.textContent = result.answer || result.error || 'No answer received.';
+        });
+
+        generateMaterialBtn.addEventListener('click', async () => {
+            const topic = document.getElementById('materialTopic').value.trim();
+            const materialType = document.getElementById('materialType').value;
+            if (!topic) {
+                materialOutput.textContent = 'Please enter a topic first.';
+                return;
+            }
+            materialOutput.textContent = 'Generating material…';
+            const result = await postJson('/generate-material', {topic, material_type: materialType});
+            materialOutput.textContent = result.material || result.error || 'No content generated.';
+        });
+
+        startTimerBtn.addEventListener('click', async () => {
+            if (timerId) return;
+            const response = await fetch('/start-timer');
+            const data = await response.json();
+            remainingSeconds = data.seconds || 1500;
+            pomodoroTimer.textContent = formatTime(remainingSeconds);
+            timerId = setInterval(() => {
+                if (remainingSeconds <= 0) {
+                    clearInterval(timerId);
+                    timerId = null;
+                    pomodoroTimer.textContent = '00:00';
+                    return;
+                }
+                remainingSeconds -= 1;
+                pomodoroTimer.textContent = formatTime(remainingSeconds);
+            }, 1000);
+        });
+
+        resetTimerBtn.addEventListener('click', () => {
+            clearInterval(timerId);
+            timerId = null;
+            remainingSeconds = 1500;
+            pomodoroTimer.textContent = formatTime(remainingSeconds);
+        });
+
+        async function refreshSummary() {
+            const response = await fetch('/summary');
+            if (!response.ok) return;
+            const data = await response.json();
+            metricHours.textContent = data.total_hours;
+            metricStreak.textContent = data.study_streak;
+            metricSubjects.textContent = data.subject_count;
+        }
+
+        refreshSummary();
+    </script>
+</body>
+
+</html>
+
+    </center>
+
+</body>
+
+</html>
